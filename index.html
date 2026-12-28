@@ -1,0 +1,1029 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Vexora Travels | Trips Of Kochi — Luxury Cabs &amp; Tariff</title>
+  <meta name="description" content="Vexora Travels — Trips Of Kochi. Transparent Kerala taxi tariff, 8hr local packages, short trips, airport transfers, and well-maintained AC fleet." />
+
+  <!-- Google Fonts: Plus Jakarta Sans & Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            obsidian: '#0b0b0b',
+            charcoal: '#121212',
+            surface: '#181818',
+            surfaceHover: '#1f1f1f',
+            gold: '#E5C158',
+            goldDeep: '#D4AF37',
+            goldMuted: '#9e8436',
+          },
+          fontFamily: {
+            sans: ['"Plus Jakarta Sans"', 'Inter', 'system-ui', 'sans-serif'],
+            body: ['Inter', '"Plus Jakarta Sans"', 'system-ui', 'sans-serif'],
+          },
+        },
+      },
+    };
+  </script>
+
+  <style>
+    body {
+      background-color: #0b0b0b;
+      color: #f5f5f5;
+      font-family: 'Plus Jakarta Sans', 'Inter', system-ui, sans-serif;
+    }
+
+    /* Signature dual-style outlined gold typography */
+    .text-gold-outline {
+      color: transparent;
+      -webkit-text-stroke: 1.5px #E5C158;
+      text-stroke: 1.5px #E5C158;
+    }
+    @media (max-width: 640px) {
+      .text-gold-outline {
+        -webkit-text-stroke: 1px #E5C158;
+      }
+    }
+
+    /* Subtle oversized dark watermark typography behind headings */
+    .watermark-text {
+      position: absolute;
+      left: 50%;
+      top: 50%;
+      transform: translate(-50%, -58%);
+      font-weight: 800;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: rgba(255, 255, 255, 0.032);
+      white-space: nowrap;
+      pointer-events: none;
+      user-select: none;
+      z-index: 0;
+      line-height: 1;
+    }
+
+    /* Hero atmospheric background */
+    .hero-bg {
+      background-color: #0b0b0b;
+      background-image:
+        linear-gradient(180deg, rgba(11, 11, 11, 0.72) 0%, rgba(11, 11, 11, 0.55) 45%, rgba(11, 11, 11, 0.96) 100%),
+        url('https://images.unsplash.com/photo-1602216056096-3b40cc0c9944?auto=format&fit=crop&w=1800&q=80');
+      background-size: cover;
+      background-position: center;
+    }
+
+    /* Smooth accordion body */
+    .accordion-content {
+      max-height: 0;
+      overflow: hidden;
+      transition: max-height 0.35s ease, opacity 0.3s ease;
+      opacity: 0;
+    }
+    .accordion-item.open .accordion-content {
+      max-height: 900px;
+      opacity: 1;
+    }
+    .accordion-item.open .accordion-chevron {
+      transform: rotate(180deg);
+    }
+    .accordion-item.open {
+      border-color: rgba(229, 193, 88, 0.45);
+      box-shadow: 0 0 0 1px rgba(229, 193, 88, 0.12), 0 18px 40px rgba(0, 0, 0, 0.45);
+    }
+
+    /* Subtle scrollbar */
+    ::-webkit-scrollbar {
+      width: 8px;
+      height: 8px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #0b0b0b;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #2b2b2b;
+      border-radius: 9999px;
+    }
+    ::-webkit-scrollbar-thumb:hover {
+      background: #D4AF37;
+    }
+
+    /* Reveal animation */
+    .reveal {
+      opacity: 0;
+      transform: translateY(18px);
+      transition: opacity 0.55s ease, transform 0.55s ease;
+    }
+    .reveal.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  </style>
+</head>
+<body class="bg-obsidian text-white antialiased overflow-x-hidden selection:bg-gold selection:text-black">
+
+  <!-- ==================== 1. STICKY DARK NAVBAR ==================== -->
+  <header class="sticky top-0 z-50 bg-obsidian/90 backdrop-blur-md border-b border-white/10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+      <!-- Brand Logo -->
+      <a href="#home" class="flex items-center gap-3 group">
+        <div class="w-11 h-11 rounded-full border-2 border-gold/80 bg-charcoal flex items-center justify-center shadow-[0_0_15px_rgba(229,193,88,0.18)] group-hover:border-gold transition">
+          <svg class="w-6 h-6 text-gold" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M7 9l9 15 9-15" />
+            <path d="M12.5 9L16 14.5 19.5 9" stroke-width="1.8" />
+          </svg>
+        </div>
+        <div class="leading-tight">
+          <span class="block text-lg sm:text-xl font-extrabold tracking-wide text-white">
+            VEXORA <span class="text-gold">TRAVELS</span>
+          </span>
+          <span class="block text-[10px] font-semibold uppercase tracking-[0.26em] text-neutral-400">
+            Trips Of Kochi
+          </span>
+        </div>
+      </a>
+
+      <!-- Desktop Navigation -->
+      <nav class="hidden md:flex items-center gap-7 text-xs font-bold uppercase tracking-[0.14em] text-neutral-300">
+        <a href="#home" class="hover:text-gold transition">Home</a>
+        <a href="#fleet" class="hover:text-gold transition">Fleet</a>
+        <a href="#tariff" class="hover:text-gold transition">Tariff</a>
+        <a href="#destinations" class="hover:text-gold transition">Destinations</a>
+        <a href="#faq" class="hover:text-gold transition">FAQ</a>
+        <button onclick="openBookingModal({ vehicle: 'Any Available Cab', pkg: 'Local Package / Kochi Trip', rate: 'Best Available Tariff' })"
+                class="px-5 py-2.5 rounded-full bg-gold hover:bg-goldDeep text-black font-extrabold text-xs tracking-wider transition shadow-lg shadow-gold/20">
+          BOOK NOW
+        </button>
+      </nav>
+
+      <!-- Mobile Hamburger -->
+      <button id="mobileMenuBtn" aria-label="Toggle Menu" class="md:hidden p-2.5 rounded-lg bg-surface border border-white/10 text-gold hover:bg-surfaceHover transition">
+        <svg id="iconOpen" class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M4 7h16M4 12h16M4 17h16" />
+        </svg>
+        <svg id="iconClose" class="w-5 h-5 hidden" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+        </svg>
+      </button>
+    </div>
+
+    <!-- Mobile Drawer -->
+    <div id="mobileMenu" class="hidden md:hidden bg-charcoal border-t border-white/10 px-4 py-4">
+      <div class="flex flex-col gap-1 text-sm font-semibold uppercase tracking-wider text-neutral-200">
+        <a href="#home" class="mobile-link px-4 py-3 rounded-xl hover:bg-surface hover:text-gold transition">Home</a>
+        <a href="#fleet" class="mobile-link px-4 py-3 rounded-xl hover:bg-surface hover:text-gold transition">Fleet</a>
+        <a href="#tariff" class="mobile-link px-4 py-3 rounded-xl hover:bg-surface hover:text-gold transition">Tariff</a>
+        <a href="#destinations" class="mobile-link px-4 py-3 rounded-xl hover:bg-surface hover:text-gold transition">Destinations</a>
+        <a href="#faq" class="mobile-link px-4 py-3 rounded-xl hover:bg-surface hover:text-gold transition">FAQ</a>
+        <button onclick="openBookingModal({ vehicle: 'Any Available Cab', pkg: 'Local Package / Kochi Trip', rate: 'Best Available Tariff' }); closeMobileMenu();"
+                class="mt-2 w-full py-3 rounded-full bg-gold hover:bg-goldDeep text-black font-extrabold text-xs tracking-widest transition">
+          BOOK NOW
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ==================== 2. HERO SECTION ==================== -->
+  <section id="home" class="hero-bg relative min-h-[82vh] flex items-center justify-center text-center px-4 sm:px-6 lg:px-8 py-24 overflow-hidden">
+    <div class="max-w-4xl mx-auto relative z-10">
+      <p class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-black/55 border border-gold/30 text-[11px] font-bold uppercase tracking-[0.22em] text-gold mb-6">
+        <span class="w-1.5 h-1.5 rounded-full bg-gold"></span>
+        Trips Of Kochi &bull; Kerala Chauffeur Service
+      </p>
+
+      <h1 class="text-4xl sm:text-6xl lg:text-7xl font-extrabold uppercase tracking-tight leading-[1.06]">
+        <span class="text-white block sm:inline">VEXORA</span>
+        <span class="text-gold-outline block sm:inline sm:ml-3">TRAVELS</span>
+      </h1>
+
+      <p class="mt-5 text-sm sm:text-base lg:text-lg text-neutral-300 max-w-2xl mx-auto leading-relaxed font-body">
+        Kochi's reliable luxury cab service for airport transfers, 8-hour local packages, flexible short trips, and curated Kerala journeys. Well-maintained AC vehicles with transparent pricing.
+      </p>
+
+      <div class="mt-9 flex flex-wrap items-center justify-center gap-4">
+        <button onclick="openBookingModal({ vehicle: 'Sedan', pkg: '8hr/80–100Km Local Package', rate: '₹2,200 – ₹2,400' })"
+                class="px-8 py-3.5 rounded-full bg-gold hover:bg-goldDeep text-black font-extrabold text-xs sm:text-sm uppercase tracking-wider transition shadow-[0_10px_28px_rgba(229,193,88,0.28)]">
+          Book Now
+        </button>
+        <a href="#tariff"
+           class="px-8 py-3.5 rounded-full bg-black/40 hover:bg-white/10 border border-gold/60 text-gold font-bold text-xs sm:text-sm uppercase tracking-wider transition">
+          View Tariff
+        </a>
+      </div>
+
+      <!-- Subtle bottom quick highlights -->
+      <div class="mt-14 grid grid-cols-2 sm:grid-cols-4 gap-4 max-w-3xl mx-auto pt-8 border-t border-white/10 text-xs uppercase tracking-widest text-neutral-400">
+        <div><span class="block text-white font-bold text-sm mb-0.5">24/7</span>Airport Dispatch</div>
+        <div><span class="block text-gold font-bold text-sm mb-0.5">6</span>AC Categories</div>
+        <div><span class="block text-white font-bold text-sm mb-0.5">₹250/hr</span>Short Trips</div>
+        <div><span class="block text-gold font-bold text-sm mb-0.5">100%</span>Transparent</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== 3. WHY CHOOSE US / PREMIUM TRAVEL ==================== -->
+  <section class="py-20 sm:py-24 px-4 sm:px-6 lg:px-8 bg-charcoal border-t border-white/5 relative overflow-hidden">
+    <div class="max-w-7xl mx-auto">
+      <div class="relative text-center mb-14 reveal">
+        <span class="watermark-text text-[4.5rem] sm:text-[7.5rem] lg:text-[9.5rem]">SERVICES</span>
+        <div class="relative z-10">
+          <p class="text-[11px] font-bold uppercase tracking-[0.26em] text-gold mb-2">Why Choose Us</p>
+          <h2 class="text-3xl sm:text-5xl font-extrabold uppercase tracking-tight">
+            <span class="text-white">PREMIUM</span>
+            <span class="text-gold-outline ml-2">TRAVEL</span>
+          </h2>
+          <p class="text-neutral-400 text-sm sm:text-base mt-3 max-w-xl mx-auto font-body">
+            Comfort, punctuality, and honest Kochi fares on every local ride and outstation drive.
+          </p>
+        </div>
+      </div>
+
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 reveal">
+        <!-- Card 1 -->
+        <div class="bg-surface border border-white/10 hover:border-gold/40 rounded-2xl p-6 transition duration-300">
+          <div class="w-12 h-12 rounded-xl bg-gold/10 border border-gold/30 text-gold flex items-center justify-center mb-5">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z" />
+            </svg>
+          </div>
+          <h3 class="text-lg font-bold text-white uppercase tracking-wide mb-2">On-Time Pickups</h3>
+          <p class="text-sm text-neutral-400 font-body leading-relaxed">Reliable 24/7 dispatch for Cochin Airport (COK), railway stations, and early-morning departures.</p>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="bg-surface border border-white/10 hover:border-gold/40 rounded-2xl p-6 transition duration-300">
+          <div class="w-12 h-12 rounded-xl bg-gold/10 border border-gold/30 text-gold flex items-center justify-center mb-5">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z" />
+            </svg>
+          </div>
+          <h3 class="text-lg font-bold text-white uppercase tracking-wide mb-2">Well-Maintained AC</h3>
+          <p class="text-sm text-neutral-400 font-body leading-relaxed">Sanitized, regularly serviced hatchbacks, sedans, and executive Innovas for smooth journeys.</p>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="bg-surface border border-white/10 hover:border-gold/40 rounded-2xl p-6 transition duration-300">
+          <div class="w-12 h-12 rounded-xl bg-gold/10 border border-gold/30 text-gold flex items-center justify-center mb-5">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M12 8c-1.657 0-3 .895-3 2s1.343 2 3 2 3 .895 3 2-1.343 2-3 2m0-8V7m0 10v-1m9-4a9 9 0 11-18 0 9 9 0 0118 0z" />
+            </svg>
+          </div>
+          <h3 class="text-lg font-bold text-white uppercase tracking-wide mb-2">Transparent Tariff</h3>
+          <p class="text-sm text-neutral-400 font-body leading-relaxed">Clear local package ranges and per-km rates with zero hidden surprises on your final bill.</p>
+        </div>
+
+        <!-- Card 4 -->
+        <div class="bg-surface border border-white/10 hover:border-gold/40 rounded-2xl p-6 transition duration-300">
+          <div class="w-12 h-12 rounded-xl bg-gold/10 border border-gold/30 text-gold flex items-center justify-center mb-5">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" />
+              <path stroke-linecap="round" stroke-linejoin="round" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" />
+            </svg>
+          </div>
+          <h3 class="text-lg font-bold text-white uppercase tracking-wide mb-2">Local Experts</h3>
+          <p class="text-sm text-neutral-400 font-body leading-relaxed">Courteous chauffeurs who know Kochi's heritage routes, business hubs, and Kerala hill roads.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== 4. OUR FLEET GRID ==================== -->
+  <section id="fleet" class="py-20 sm:py-24 px-4 sm:px-6 lg:px-8 bg-obsidian border-t border-white/5 relative overflow-hidden scroll-mt-16">
+    <div class="max-w-7xl mx-auto">
+      <div class="relative text-center mb-14 reveal">
+        <span class="watermark-text text-[4.5rem] sm:text-[7.5rem] lg:text-[9.5rem]">FLEET</span>
+        <div class="relative z-10">
+          <p class="text-[11px] font-bold uppercase tracking-[0.26em] text-gold mb-2">Choose Your Ride</p>
+          <h2 class="text-3xl sm:text-5xl font-extrabold uppercase tracking-tight">
+            <span class="text-white">OUR</span>
+            <span class="text-gold-outline ml-2">FLEET</span>
+          </h2>
+          <p class="text-neutral-400 text-sm sm:text-base mt-3 max-w-xl mx-auto font-body">
+            From nimble city hatchbacks to spacious Innova Hycross lounges—all clean, AC-equipped, and chauffeur-driven.
+          </p>
+        </div>
+      </div>
+
+      <div id="fleetGrid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 reveal">
+        <!-- Populated by JavaScript from FLEET_DATA -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== 5. CABS & TARIFF ACCORDION SECTION ==================== -->
+  <section id="tariff" class="py-20 sm:py-24 px-4 sm:px-6 lg:px-8 bg-charcoal border-t border-white/5 relative overflow-hidden scroll-mt-16">
+    <div class="max-w-5xl mx-auto">
+      <!-- Header with oversized watermark -->
+      <div class="relative text-center mb-12 reveal">
+        <span class="watermark-text text-[4.5rem] sm:text-[8rem] lg:text-[10rem]">TARIFF</span>
+        <div class="relative z-10">
+          <p class="text-[11px] font-bold uppercase tracking-[0.26em] text-gold mb-2">Our Rates</p>
+          <h2 class="text-3xl sm:text-5xl font-extrabold uppercase tracking-tight">
+            <span class="text-white">CABS &amp;</span>
+            <span class="text-gold-outline ml-2">TARIFF</span>
+          </h2>
+          <p class="text-neutral-400 text-sm sm:text-base mt-3 max-w-xl mx-auto font-body">
+            Choose from our wide range of well-maintained vehicles for your Kochi and Kerala journey.
+          </p>
+        </div>
+      </div>
+
+      <!-- Subheader: Package Rates -->
+      <div class="text-center mb-8 reveal">
+        <p class="text-[11px] font-bold uppercase tracking-[0.24em] text-gold mb-1">Local Packages (8hr / 80–100 Km)</p>
+        <h3 class="text-2xl sm:text-3xl font-extrabold uppercase tracking-tight">
+          <span class="text-white">PACKAGE</span>
+          <span class="text-gold-outline ml-1.5">RATES</span>
+        </h3>
+      </div>
+
+      <!-- Numbered Accordion Rows (1 to 6) -->
+      <div id="tariffAccordion" class="space-y-4 reveal">
+        <!-- Populated by JavaScript -->
+      </div>
+
+      <!-- Short Trips (4 Hr Minimum) Rate Card Table -->
+      <div class="mt-16 reveal">
+        <div class="text-center mb-8">
+          <p class="text-[11px] font-bold uppercase tracking-[0.24em] text-gold mb-1">Flexible Hourly Rides</p>
+          <h3 class="text-2xl sm:text-3xl font-extrabold uppercase tracking-tight">
+            <span class="text-white">SHORT</span>
+            <span class="text-gold-outline ml-1.5">TRIPS</span>
+          </h3>
+          <p class="text-xs sm:text-sm text-neutral-400 mt-2">4 Hr Minimum Booking &bull; Includes 10 Km per hour</p>
+        </div>
+
+        <div class="bg-surface border border-gold/25 rounded-2xl overflow-hidden shadow-xl">
+          <div class="overflow-x-auto">
+            <table class="w-full text-left border-collapse">
+              <thead>
+                <tr class="bg-gold text-black text-[11px] sm:text-xs font-extrabold uppercase tracking-wider">
+                  <th class="py-3.5 px-4 sm:px-6">Vehicle Category</th>
+                  <th class="py-3.5 px-4 sm:px-6">Included Km</th>
+                  <th class="py-3.5 px-4 sm:px-6">Hourly Rate</th>
+                  <th class="py-3.5 px-4 sm:px-6 text-right">Book</th>
+                </tr>
+              </thead>
+              <tbody id="shortTripsBody" class="divide-y divide-white/5 text-sm">
+                <!-- Populated by JavaScript -->
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+
+      <!-- IMPORTANT INFORMATION Callout Box -->
+      <div class="mt-14 bg-obsidian border border-gold/30 rounded-2xl p-6 sm:p-8 reveal">
+        <h4 class="text-sm font-extrabold uppercase tracking-[0.18em] text-gold mb-4">
+          Important Information
+        </h4>
+        <ul class="space-y-2.5 text-sm text-neutral-300 font-body">
+          <li class="flex items-start gap-3">
+            <span class="w-1.5 h-1.5 rounded-full bg-gold mt-2 shrink-0"></span>
+            <span><strong class="text-white">Additional Charges:</strong> Parking fee, Road Toll, and Interstate Permit are billed extra as actuals.</span>
+          </li>
+          <li class="flex items-start gap-3">
+            <span class="w-1.5 h-1.5 rounded-full bg-gold mt-2 shrink-0"></span>
+            <span>Extra Km charges will be applicable as per the selected vehicle type beyond the package limit.</span>
+          </li>
+          <li class="flex items-start gap-3">
+            <span class="w-1.5 h-1.5 rounded-full bg-gold mt-2 shrink-0"></span>
+            <span>Above rates may change depending on peak season, holidays, or special itinerary requirements.</span>
+          </li>
+          <li class="flex items-start gap-3">
+            <span class="w-1.5 h-1.5 rounded-full bg-gold mt-2 shrink-0"></span>
+            <span>Kilometre counting is calculated from <strong class="text-white">Pickup to Pickup</strong> or <strong class="text-white">Garage to Garage</strong> as applicable.</span>
+          </li>
+        </ul>
+
+        <div class="mt-6 rounded-xl bg-gold/10 border border-gold/25 px-4 py-3 text-xs sm:text-sm font-semibold text-gold">
+          The prices displayed here are only for reference purposes. For better pricing or custom Kerala tour quotes, please contact our executive on WhatsApp.
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== 6. SAFE & EASY + POPULAR DESTINATIONS ==================== -->
+  <section id="destinations" class="py-20 sm:py-24 px-4 sm:px-6 lg:px-8 bg-obsidian border-t border-white/5 relative overflow-hidden scroll-mt-16">
+    <div class="max-w-7xl mx-auto">
+      <!-- Safe & Easy Split Highlight -->
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center mb-24 reveal">
+        <div class="lg:col-span-5 relative">
+          <div class="rounded-3xl overflow-hidden border border-white/10 shadow-2xl relative aspect-[4/3]">
+            <img src="https://images.unsplash.com/photo-1593693397690-362cb9666fc2?auto=format&fit=crop&w=900&q=80"
+                 alt="Kerala Backwaters Travel"
+                 class="w-full h-full object-cover"
+                 onerror="this.src='https://placehold.co/800x600/181818/E5C158?text=Trips+Of+Kochi'" />
+            <div class="absolute inset-0 bg-gradient-to-t from-black/70 via-transparent to-transparent"></div>
+          </div>
+          <div class="hidden sm:block absolute -bottom-5 -right-5 bg-gold text-black rounded-2xl p-4 shadow-xl max-w-[210px]">
+            <p class="font-extrabold text-xs uppercase tracking-wider">Trusted In Kochi</p>
+            <p class="text-[11px] font-semibold mt-1 leading-snug">Verified drivers &amp; clean AC vehicles for families &amp; corporate trips.</p>
+          </div>
+        </div>
+
+        <div class="lg:col-span-7 lg:pl-6">
+          <p class="text-[11px] font-bold uppercase tracking-[0.26em] text-gold mb-2">Comfort First</p>
+          <h2 class="text-3xl sm:text-4xl lg:text-5xl font-extrabold uppercase tracking-tight leading-tight">
+            <span class="text-white">SAFE &amp; EASY</span>
+            <span class="text-gold-outline block sm:inline sm:ml-2">TRAVEL</span>
+          </h2>
+          <p class="text-neutral-400 text-sm sm:text-base mt-4 font-body leading-relaxed max-w-xl">
+            Whether you are landing at Cochin International Airport, exploring Fort Kochi heritage streets, or heading into the misty hills of Munnar, Vexora Travels ensures a stress-free ride.
+          </p>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 mt-7 text-sm">
+            <div class="flex items-center gap-3 text-neutral-200">
+              <span class="w-6 h-6 rounded-full bg-gold/15 border border-gold/40 text-gold flex items-center justify-center text-xs font-bold">✓</span>
+              Flight-tracked Airport Pickups
+            </div>
+            <div class="flex items-center gap-3 text-neutral-200">
+              <span class="w-6 h-6 rounded-full bg-gold/15 border border-gold/40 text-gold flex items-center justify-center text-xs font-bold">✓</span>
+              Polite, English/Malayalam Drivers
+            </div>
+            <div class="flex items-center gap-3 text-neutral-200">
+              <span class="w-6 h-6 rounded-full bg-gold/15 border border-gold/40 text-gold flex items-center justify-center text-xs font-bold">✓</span>
+              Flexible Hourly Short Trips
+            </div>
+            <div class="flex items-center gap-3 text-neutral-200">
+              <span class="w-6 h-6 rounded-full bg-gold/15 border border-gold/40 text-gold flex items-center justify-center text-xs font-bold">✓</span>
+              Direct WhatsApp Confirmation
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Popular Destinations Grid -->
+      <div class="relative text-center mb-12 reveal">
+        <span class="watermark-text text-[3.5rem] sm:text-[7rem] lg:text-[9rem]">TRAVEL</span>
+        <div class="relative z-10">
+          <p class="text-[11px] font-bold uppercase tracking-[0.26em] text-gold mb-2">Explore Kerala</p>
+          <h2 class="text-3xl sm:text-5xl font-extrabold uppercase tracking-tight">
+            <span class="text-white">POPULAR</span>
+            <span class="text-gold-outline ml-2">DESTINATIONS</span>
+          </h2>
+        </div>
+      </div>
+
+      <div id="destinationsGrid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5 reveal">
+        <!-- Populated by JavaScript -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== 7. STATS STRIP & FAQ ACCORDION ==================== -->
+  <section class="py-16 px-4 sm:px-6 lg:px-8 bg-charcoal border-t border-white/5 relative overflow-hidden">
+    <div class="max-w-6xl mx-auto">
+      <div class="relative reveal">
+        <span class="watermark-text text-[4rem] sm:text-[7rem] lg:text-[8.5rem]">NUMBERS</span>
+        <div class="grid grid-cols-2 lg:grid-cols-4 gap-5 relative z-10">
+          <div class="bg-surface/90 border border-white/10 rounded-2xl p-6 text-center">
+            <p class="text-3xl sm:text-4xl font-extrabold text-gold">6+</p>
+            <p class="text-xs uppercase tracking-widest text-neutral-400 mt-1.5 font-semibold">AC Categories</p>
+          </div>
+          <div class="bg-surface/90 border border-white/10 rounded-2xl p-6 text-center">
+            <p class="text-3xl sm:text-4xl font-extrabold text-white">500+</p>
+            <p class="text-xs uppercase tracking-widest text-neutral-400 mt-1.5 font-semibold">Happy Trips</p>
+          </div>
+          <div class="bg-surface/90 border border-white/10 rounded-2xl p-6 text-center">
+            <p class="text-3xl sm:text-4xl font-extrabold text-gold">24/7</p>
+            <p class="text-xs uppercase tracking-widest text-neutral-400 mt-1.5 font-semibold">Kochi Dispatch</p>
+          </div>
+          <div class="bg-surface/90 border border-white/10 rounded-2xl p-6 text-center">
+            <p class="text-3xl sm:text-4xl font-extrabold text-white">100%</p>
+            <p class="text-xs uppercase tracking-widest text-neutral-400 mt-1.5 font-semibold">Verified Drivers</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ Accordion -->
+  <section id="faq" class="py-20 sm:py-24 px-4 sm:px-6 lg:px-8 bg-obsidian border-t border-white/5 relative overflow-hidden scroll-mt-16">
+    <div class="max-w-4xl mx-auto">
+      <div class="relative text-center mb-12 reveal">
+        <span class="watermark-text text-[4.5rem] sm:text-[8rem] lg:text-[9.5rem]">FAQ</span>
+        <div class="relative z-10">
+          <p class="text-[11px] font-bold uppercase tracking-[0.26em] text-gold mb-2">Got Questions?</p>
+          <h2 class="text-3xl sm:text-5xl font-extrabold uppercase tracking-tight">
+            <span class="text-white">COMMON</span>
+            <span class="text-gold-outline ml-2">QUESTIONS</span>
+          </h2>
+        </div>
+      </div>
+
+      <div id="faqAccordion" class="space-y-3 reveal">
+        <!-- Populated by JavaScript -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== 8. DARK MULTI-COLUMN FOOTER ==================== -->
+  <footer class="bg-charcoal border-t border-white/10 pt-16 pb-10 px-4 sm:px-6 lg:px-8">
+    <div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-12 gap-10 pb-12 border-b border-white/10">
+      <!-- Brand Column -->
+      <div class="md:col-span-5">
+        <div class="flex items-center gap-3 mb-4">
+          <div class="w-11 h-11 rounded-full border-2 border-gold/80 bg-obsidian flex items-center justify-center">
+            <svg class="w-6 h-6 text-gold" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M7 9l9 15 9-15" />
+              <path d="M12.5 9L16 14.5 19.5 9" stroke-width="1.8" />
+            </svg>
+          </div>
+          <div class="leading-tight">
+            <span class="block text-xl font-extrabold tracking-wide text-white">VEXORA <span class="text-gold">TRAVELS</span></span>
+            <span class="block text-[10px] font-semibold uppercase tracking-[0.26em] text-neutral-400">Trips Of Kochi</span>
+          </div>
+        </div>
+        <p class="text-sm text-neutral-400 font-body max-w-sm leading-relaxed">
+          Kochi's reliable cab and tour provider. We specialize in Cochin Airport transfers, 8hr local packages, short hourly rides, and customized Kerala journeys.
+        </p>
+      </div>
+
+      <!-- Quick Links -->
+      <div class="md:col-span-2">
+        <h4 class="text-xs font-extrabold uppercase tracking-[0.2em] text-gold mb-4">Quick Links</h4>
+        <ul class="space-y-2.5 text-sm text-neutral-400">
+          <li><a href="#home" class="hover:text-gold transition">Home</a></li>
+          <li><a href="#fleet" class="hover:text-gold transition">Our Fleet</a></li>
+          <li><a href="#tariff" class="hover:text-gold transition">Cabs &amp; Tariff</a></li>
+          <li><a href="#destinations" class="hover:text-gold transition">Destinations</a></li>
+          <li><a href="#faq" class="hover:text-gold transition">FAQ</a></li>
+        </ul>
+      </div>
+
+      <!-- Services -->
+      <div class="md:col-span-2">
+        <h4 class="text-xs font-extrabold uppercase tracking-[0.2em] text-gold mb-4">Services</h4>
+        <ul class="space-y-2.5 text-sm text-neutral-400">
+          <li>Airport Taxi (COK)</li>
+          <li>Local 8hr Packages</li>
+          <li>Short Trips (4hr Min)</li>
+          <li>Outstation Tours</li>
+          <li>Corporate Rides</li>
+        </ul>
+      </div>
+
+      <!-- Contact -->
+      <div class="md:col-span-3">
+        <h4 class="text-xs font-extrabold uppercase tracking-[0.2em] text-gold mb-4">Contact</h4>
+        <ul class="space-y-3 text-sm text-neutral-300 font-body">
+          <li class="flex items-start gap-2.5">
+            <svg class="w-4 h-4 text-gold mt-1 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" />
+              <path stroke-linecap="round" stroke-linejoin="round" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" />
+            </svg>
+            <span>Ernakulam, Kochi, Kerala, India</span>
+          </li>
+          <li class="flex items-start gap-2.5">
+            <svg class="w-4 h-4 text-gold mt-1 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z" />
+            </svg>
+            <a href="tel:+919876543210" class="hover:text-gold transition">+91 98765 43210</a>
+          </li>
+          <li class="flex items-start gap-2.5">
+            <svg class="w-4 h-4 text-gold mt-1 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
+            </svg>
+            <a href="mailto:hello@vexoratravels.in" class="hover:text-gold transition">hello@vexoratravels.in</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="max-w-7xl mx-auto pt-6 text-center text-xs text-neutral-500">
+      &copy; <span id="year"></span> Vexora Travels — Trips Of Kochi. All rights reserved.
+    </div>
+  </footer>
+
+  <!-- ==================== 9. FLOATING WHATSAPP BUTTON ==================== -->
+  <a id="floatingWaBtn"
+     href="#"
+     target="_blank"
+     rel="noopener noreferrer"
+     aria-label="Chat on WhatsApp"
+     class="fixed bottom-6 right-6 z-40 w-14 h-14 rounded-full bg-[#25D366] hover:bg-[#1fb85a] text-white shadow-[0_8px_24px_rgba(37,211,102,0.45)] flex items-center justify-center transition transform hover:scale-105">
+    <svg class="w-7 h-7" fill="currentColor" viewBox="0 0 24 24">
+      <path d="M20.52 3.48A11.86 11.86 0 0012.06 0C5.46 0 .1 5.36.1 11.96c0 2.1.55 4.16 1.6 5.97L0 24l6.23-1.63a11.92 11.92 0 005.83 1.5h.01c6.6 0 11.96-5.36 11.96-11.96 0-3.2-1.24-6.2-3.51-8.43zM12.07 21.84h-.01a9.87 9.87 0 01-5.03-1.38l-.36-.21-3.7.97.99-3.61-.23-.37a9.88 9.88 0 01-1.51-5.28C2.22 6.53 6.64 2.1 12.07 2.1c2.63 0 5.1 1.03 6.96 2.89a9.8 9.8 0 012.88 6.97c0 5.43-4.42 9.88-9.84 9.88zm5.42-7.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.16-.17.2-.35.22-.64.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.07-.15-.67-1.61-.92-2.21-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.07 2.88 1.21 3.08.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.69.63.71.23 1.36.2 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.13-.27-.2-.57-.35z"/>
+    </svg>
+  </a>
+
+  <!-- ==================== WHATSAPP BOOKING MODAL ==================== -->
+  <div id="bookingModal" class="fixed inset-0 z-50 hidden items-center justify-center bg-black/80 backdrop-blur-sm p-4">
+    <div class="bg-surface border border-gold/35 rounded-3xl w-full max-w-md shadow-2xl overflow-hidden">
+      <div class="px-6 py-5 bg-charcoal border-b border-white/10 flex items-center justify-between">
+        <div>
+          <p class="text-[10px] font-bold uppercase tracking-[0.24em] text-gold">Vexora Travels</p>
+          <h3 class="text-xl font-extrabold text-white">Book Your Cab</h3>
+        </div>
+        <button onclick="closeBookingModal()" class="p-2 rounded-full text-neutral-400 hover:text-white hover:bg-white/10 transition" aria-label="Close modal">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+          </svg>
+        </button>
+      </div>
+
+      <form id="bookingForm" class="p-6 space-y-4">
+        <div class="rounded-2xl bg-obsidian border border-white/10 p-4 space-y-1.5 text-xs">
+          <div class="flex justify-between gap-2"><span class="text-neutral-400">Vehicle</span><span id="modalVehicle" class="font-bold text-white text-right"></span></div>
+          <div class="flex justify-between gap-2"><span class="text-neutral-400">Package</span><span id="modalPkg" class="font-semibold text-neutral-200 text-right"></span></div>
+          <div class="flex justify-between gap-2 pt-1.5 border-t border-white/10"><span class="text-neutral-400">Tariff</span><span id="modalRate" class="font-extrabold text-gold text-right"></span></div>
+        </div>
+
+        <div>
+          <label for="custName" class="block text-xs font-bold uppercase tracking-wider text-neutral-400 mb-1.5">Your Name</label>
+          <input id="custName" type="text" required placeholder="e.g., Rahul Menon" class="w-full px-4 py-2.5 rounded-xl bg-obsidian border border-white/15 text-sm text-white placeholder-neutral-500 focus:outline-none focus:border-gold" />
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+          <div>
+            <label for="pickupDate" class="block text-xs font-bold uppercase tracking-wider text-neutral-400 mb-1.5">Pickup Date &amp; Time</label>
+            <input id="pickupDate" type="datetime-local" required class="w-full px-3 py-2.5 rounded-xl bg-obsidian border border-white/15 text-sm text-white focus:outline-none focus:border-gold" />
+          </div>
+          <div>
+            <label for="pickupLocation" class="block text-xs font-bold uppercase tracking-wider text-neutral-400 mb-1.5">Pickup Location</label>
+            <input id="pickupLocation" type="text" required placeholder="e.g., Cochin Airport" class="w-full px-4 py-2.5 rounded-xl bg-obsidian border border-white/15 text-sm text-white placeholder-neutral-500 focus:outline-none focus:border-gold" />
+          </div>
+        </div>
+
+        <button type="submit" class="w-full py-3.5 rounded-full bg-gold hover:bg-goldDeep text-black font-extrabold text-xs uppercase tracking-widest transition shadow-lg shadow-gold/20">
+          Confirm on WhatsApp
+        </button>
+      </form>
+    </div>
+  </div>
+
+  <!-- ==================== CONFIGURATION & INTERACTIVE LOGIC ==================== -->
+  <script>
+    // Replace with your live WhatsApp number (country code + number, no '+' or spaces)
+    const WHATSAPP_NUMBER = '919876543210';
+
+    const FLEET_DATA = [
+      {
+        id: 1,
+        name: 'Hatchback',
+        subtitle: 'WagonR / Swift / Celerio',
+        seats: '4 PASSENGERS',
+        priceRange: '₹2,000 – ₹2,200',
+        extraKm: '₹19/km',
+        img: 'https://placehold.co/600x360/181818/E5C158?text=Hatchback',
+        rows: [
+          { duration: '8hr / 80Km Local Package', km: '80 Km', rate: '₹2,000/-' },
+          { duration: '8hr / 100Km Local Package', km: '100 Km', rate: '₹2,200/-' },
+          { duration: 'Extra Km Rate', km: 'Per Km', rate: '₹19/km' },
+        ],
+      },
+      {
+        id: 2,
+        name: 'Sedan',
+        subtitle: 'Dzire / Etios / Amaze',
+        seats: '4 PASSENGERS',
+        priceRange: '₹2,200 – ₹2,400',
+        extraKm: '₹20/km',
+        img: 'https://placehold.co/600x360/181818/E5C158?text=Sedan',
+        rows: [
+          { duration: '8hr / 80Km Local Package', km: '80 Km', rate: '₹2,200/-' },
+          { duration: '8hr / 100Km Local Package', km: '100 Km', rate: '₹2,400/-' },
+          { duration: 'Extra Km Rate', km: 'Per Km', rate: '₹20/km' },
+        ],
+      },
+      {
+        id: 3,
+        name: 'Ertiga Category',
+        subtitle: 'Maruti Ertiga / XL6',
+        seats: '6–7 PASSENGERS',
+        priceRange: '₹2,500 – ₹2,800',
+        extraKm: '₹22/km',
+        img: 'https://placehold.co/600x360/181818/E5C158?text=Ertiga+Category',
+        rows: [
+          { duration: '8hr / 80Km Local Package', km: '80 Km', rate: '₹2,500/-' },
+          { duration: '8hr / 100Km Local Package', km: '100 Km', rate: '₹2,800/-' },
+          { duration: 'Extra Km Rate', km: 'Per Km', rate: '₹22/km' },
+        ],
+      },
+      {
+        id: 4,
+        name: 'Innova',
+        subtitle: 'Toyota Innova Standard',
+        seats: '7 PASSENGERS',
+        priceRange: '₹2,800 – ₹3,200',
+        extraKm: '₹23/km',
+        img: 'https://placehold.co/600x360/181818/E5C158?text=Toyota+Innova',
+        rows: [
+          { duration: '8hr / 80Km Local Package', km: '80 Km', rate: '₹2,800/-' },
+          { duration: '8hr / 100Km Local Package', km: '100 Km', rate: '₹3,200/-' },
+          { duration: 'Extra Km Rate', km: 'Per Km', rate: '₹23/km' },
+        ],
+      },
+      {
+        id: 5,
+        name: 'Innova Crysta',
+        subtitle: 'Executive Touring SUV',
+        seats: '7 PASSENGERS',
+        priceRange: '₹3,200 – ₹3,500',
+        extraKm: '₹23/km',
+        img: 'https://placehold.co/600x360/181818/E5C158?text=Innova+Crysta',
+        rows: [
+          { duration: '8hr / 80Km Local Package', km: '80 Km', rate: '₹3,200/-' },
+          { duration: '8hr / 100Km Local Package', km: '100 Km', rate: '₹3,500/-' },
+          { duration: 'Extra Km Rate', km: 'Per Km', rate: '₹23/km' },
+        ],
+      },
+      {
+        id: 6,
+        name: 'Innova Hycross',
+        subtitle: 'Premium Hybrid Lounge',
+        seats: '7 PASSENGERS',
+        priceRange: '₹3,500 – ₹4,000',
+        extraKm: '₹24/km',
+        img: 'https://placehold.co/600x360/181818/E5C158?text=Innova+Hycross',
+        rows: [
+          { duration: '8hr / 80Km Local Package', km: '80 Km', rate: '₹3,500/-' },
+          { duration: '8hr / 100Km Local Package', km: '100 Km', rate: '₹4,000/-' },
+          { duration: 'Extra Km Rate', km: 'Per Km', rate: '₹24/km' },
+        ],
+      },
+    ];
+
+    const SHORT_TRIPS_DATA = [
+      { category: 'Hatchback', km: '10 Km / hr', rate: '₹250/hr/10Km' },
+      { category: 'Sedan', km: '10 Km / hr', rate: '₹300/hr/10Km' },
+      { category: 'XL / SUV Ertiga Category', km: '10 Km / hr', rate: '₹350/hr/10Km' },
+      { category: 'Super XL Innova Category', km: '10 Km / hr', rate: '₹400/hr/10Km' },
+    ];
+
+    const DESTINATIONS_DATA = [
+      { name: 'Fort Kochi', sub: 'Heritage & Fishing Nets', img: 'https://images.unsplash.com/photo-1602216056096-3b40cc0c9944?auto=format&fit=crop&w=700&q=80' },
+      { name: 'Munnar', sub: 'Tea Gardens & Hills', img: 'https://images.unsplash.com/photo-1593693411515-c20261bcad6e?auto=format&fit=crop&w=700&q=80' },
+      { name: 'Alleppey', sub: 'Houseboat Backwaters', img: 'https://images.unsplash.com/photo-1593693397690-362cb9666fc2?auto=format&fit=crop&w=700&q=80' },
+      { name: 'Wayanad', sub: 'Mist, Caves & Forests', img: 'https://images.unsplash.com/photo-1544735716-392fe2489ffa?auto=format&fit=crop&w=700&q=80' },
+      { name: 'Athirappilly', sub: 'Majestic Waterfalls', img: 'https://images.unsplash.com/photo-1432405972618-c60b0225b8f9?auto=format&fit=crop&w=700&q=80' },
+      { name: 'Kumarakom', sub: 'Lagoon Retreats', img: 'https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=700&q=80' },
+      { name: 'Vagamon', sub: 'Pine Valleys & Meadows', img: 'https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=700&q=80' },
+      { name: 'Trivandrum', sub: 'Capital & Coastal Temples', img: 'https://images.unsplash.com/photo-1582510003544-4d00b7f74220?auto=format&fit=crop&w=700&q=80' },
+    ];
+
+    const FAQ_DATA = [
+      {
+        q: 'How does the 8hr / 80–100 Km Local Package work?',
+        a: 'You get 8 hours of chauffeur-driven AC travel covering 80 Km or 100 Km as selected. Ideal for Kochi sightseeing, business visits, or airport-to-city itineraries.',
+      },
+      {
+        q: 'What is the minimum duration for Short Trips?',
+        a: 'All Short Trips have a 4-hour minimum billing rule and include 10 Km per hour across Kochi city limits.',
+      },
+      {
+        q: 'Are road tolls, parking fees, and permits included?',
+        a: 'No. Parking charges, road tolls, and interstate permits are billed extra as actuals.',
+      },
+      {
+        q: 'How are kilometres calculated?',
+        a: 'Kilometre counting is calculated from Pickup to Pickup or Garage to Garage depending on the trip type and location.',
+      },
+      {
+        q: 'Can I book a cab directly on WhatsApp?',
+        a: 'Yes! Click any Book button on our fleet or tariff tables to open the booking modal and send your pre-filled trip details directly to our Kochi dispatch team on WhatsApp.',
+      },
+    ];
+
+    // ---- Render Fleet Grid ----
+    document.getElementById('fleetGrid').innerHTML = FLEET_DATA.map((v) => `
+      <div class="bg-surface border border-white/10 hover:border-gold/45 rounded-2xl overflow-hidden flex flex-col justify-between transition duration-300 group">
+        <div>
+          <div class="relative h-48 bg-obsidian overflow-hidden">
+            <img src="${v.img}" alt="${v.name}" class="w-full h-full object-cover group-hover:scale-105 transition duration-500"
+                 onerror="this.src='https://placehold.co/600x360/181818/E5C158?text=${encodeURIComponent(v.name)}'" />
+            <span class="absolute top-3 left-3 px-3 py-1 rounded-full bg-black/75 border border-gold/40 text-gold text-[10px] font-bold uppercase tracking-wider">
+              ${v.seats} &bull; AC
+            </span>
+          </div>
+          <div class="p-6">
+            <h3 class="text-xl font-extrabold text-white">${v.name}</h3>
+            <p class="text-xs text-neutral-400 mt-0.5">${v.subtitle}</p>
+            <div class="mt-4 pt-4 border-t border-white/10 flex items-baseline justify-between gap-2">
+              <div>
+                <p class="text-[10px] font-bold uppercase tracking-wider text-neutral-500">8hr Package</p>
+                <p class="text-lg font-extrabold text-gold">${v.priceRange}</p>
+              </div>
+              <div class="text-right">
+                <p class="text-[10px] font-bold uppercase tracking-wider text-neutral-500">Extra Km</p>
+                <p class="text-sm font-bold text-neutral-200">${v.extraKm}</p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="px-6 pb-6">
+          <button onclick="openBookingModal({ vehicle: '${v.name}', pkg: '8hr / 80–100Km Local Package', rate: '${v.priceRange}' })"
+                  class="w-full py-3 rounded-xl bg-gold hover:bg-goldDeep text-black font-extrabold text-xs uppercase tracking-widest transition">
+            Book Now
+          </button>
+        </div>
+      </div>
+    `).join('');
+
+    // ---- Render Numbered Cabs & Tariff Accordion ----
+    document.getElementById('tariffAccordion').innerHTML = FLEET_DATA.map((v, idx) => `
+      <div class="accordion-item ${idx === 0 ? 'open' : ''} bg-surface border border-white/10 rounded-2xl transition duration-300 overflow-hidden">
+        <button type="button" onclick="toggleTariffAccordion(this)" class="w-full px-5 sm:px-6 py-4 sm:py-5 flex items-center justify-between gap-4 text-left hover:bg-surfaceHover/60 transition">
+          <div class="flex items-center gap-4">
+            <span class="w-8 h-8 sm:w-9 sm:h-9 rounded-lg bg-gold/15 border border-gold/40 text-gold font-extrabold text-sm flex items-center justify-center shrink-0">
+              ${v.id}
+            </span>
+            <div>
+              <h4 class="text-base sm:text-lg font-extrabold text-white">${v.name}</h4>
+              <p class="text-[11px] font-semibold uppercase tracking-wider text-neutral-400">
+                ${v.seats} &bull; AC &bull; EXTRA ${v.extraKm.toUpperCase()}
+              </p>
+            </div>
+          </div>
+          <svg class="accordion-chevron w-5 h-5 text-gold transition-transform duration-300 shrink-0" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" />
+          </svg>
+        </button>
+
+        <div class="accordion-content">
+          <div class="px-4 sm:px-6 pb-6 pt-1">
+            <div class="rounded-xl overflow-hidden border border-white/10 bg-obsidian">
+              <div class="overflow-x-auto">
+                <table class="w-full text-left border-collapse">
+                  <thead>
+                    <tr class="bg-gold text-black text-[11px] font-extrabold uppercase tracking-wider">
+                      <th class="py-3 px-4">Duration / Package</th>
+                      <th class="py-3 px-4">Included Km</th>
+                      <th class="py-3 px-4">Rate</th>
+                      <th class="py-3 px-4 text-right">Book</th>
+                    </tr>
+                  </thead>
+                  <tbody class="divide-y divide-white/5 text-xs sm:text-sm">
+                    ${v.rows.map((r) => `
+                      <tr class="hover:bg-white/[0.03] transition">
+                        <td class="py-3.5 px-4 font-semibold text-neutral-200">${r.duration}</td>
+                        <td class="py-3.5 px-4 text-neutral-400">${r.km}</td>
+                        <td class="py-3.5 px-4 font-extrabold text-gold">${r.rate}</td>
+                        <td class="py-3.5 px-4 text-right">
+                          <button type="button"
+                                  onclick="openBookingModal({ vehicle: '${v.name}', pkg: '${r.duration}', rate: '${r.rate}' })"
+                                  class="px-4 py-1.5 rounded-lg bg-gold hover:bg-goldDeep text-black font-extrabold text-[11px] uppercase tracking-wider transition">
+                            Book
+                          </button>
+                        </td>
+                      </tr>
+                    `).join('')}
+                  </tbody>
+                </table>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    `).join('');
+
+    function toggleTariffAccordion(btn) {
+      const item = btn.closest('.accordion-item');
+      const isOpen = item.classList.contains('open');
+      document.querySelectorAll('#tariffAccordion .accordion-item').forEach((el) => el.classList.remove('open'));
+      if (!isOpen) item.classList.add('open');
+    }
+
+    // ---- Render Short Trips Table ----
+    document.getElementById('shortTripsBody').innerHTML = SHORT_TRIPS_DATA.map((s) => `
+      <tr class="hover:bg-white/[0.03] transition">
+        <td class="py-4 px-4 sm:px-6 font-bold text-white">${s.category}</td>
+        <td class="py-4 px-4 sm:px-6 text-neutral-400">${s.km}</td>
+        <td class="py-4 px-4 sm:px-6 font-extrabold text-gold">${s.rate}</td>
+        <td class="py-4 px-4 sm:px-6 text-right">
+          <button type="button"
+                  onclick="openBookingModal({ vehicle: '${s.category}', pkg: 'Short Trip (4 Hr Minimum)', rate: '${s.rate}' })"
+                  class="px-4 py-1.5 rounded-lg bg-gold hover:bg-goldDeep text-black font-extrabold text-[11px] uppercase tracking-wider transition">
+            Book
+          </button>
+        </td>
+      </tr>
+    `).join('');
+
+    // ---- Render Popular Destinations Grid ----
+    document.getElementById('destinationsGrid').innerHTML = DESTINATIONS_DATA.map((d) => `
+      <button type="button"
+              onclick="openBookingModal({ vehicle: 'Sedan / Ertiga / Innova', pkg: '${d.name} Trip from Kochi', rate: 'Custom Package Quote' })"
+              class="group relative h-64 rounded-2xl overflow-hidden text-left border border-white/10 hover:border-gold/50 transition shadow-lg">
+        <img src="${d.img}" alt="${d.name}" class="w-full h-full object-cover group-hover:scale-105 transition duration-500"
+             onerror="this.src='https://placehold.co/600x450/181818/E5C158?text=${encodeURIComponent(d.name)}'" />
+        <div class="absolute inset-0 bg-gradient-to-t from-black/90 via-black/30 to-transparent"></div>
+        <div class="absolute bottom-4 left-4 right-4">
+          <p class="text-[10px] font-bold uppercase tracking-[0.2em] text-gold">${d.sub}</p>
+          <h3 class="text-lg font-extrabold text-white uppercase tracking-wide mt-0.5">${d.name}</h3>
+        </div>
+      </button>
+    `).join('');
+
+    // ---- Render FAQ Accordion ----
+    document.getElementById('faqAccordion').innerHTML = FAQ_DATA.map((f, idx) => `
+      <div class="accordion-item ${idx === 0 ? 'open' : ''} bg-surface border border-white/10 rounded-2xl overflow-hidden transition">
+        <button type="button" onclick="toggleFaq(this)" class="w-full px-6 py-4 flex items-center justify-between gap-4 text-left hover:bg-surfaceHover/60 transition">
+          <span class="font-bold text-sm sm:text-base text-white">${f.q}</span>
+          <svg class="accordion-chevron w-5 h-5 text-gold transition-transform duration-300 shrink-0" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" />
+          </svg>
+        </button>
+        <div class="accordion-content">
+          <div class="px-6 pb-5 text-sm text-neutral-400 font-body leading-relaxed border-t border-white/5 pt-3">
+            ${f.a}
+          </div>
+        </div>
+      </div>
+    `).join('');
+
+    function toggleFaq(btn) {
+      const item = btn.closest('.accordion-item');
+      item.classList.toggle('open');
+    }
+
+    // ---- Booking Modal Logic ----
+    let activeBooking = {};
+
+    function openBookingModal(details) {
+      activeBooking = details;
+      document.getElementById('modalVehicle').textContent = details.vehicle;
+      document.getElementById('modalPkg').textContent = details.pkg;
+      document.getElementById('modalRate').textContent = details.rate;
+      const modal = document.getElementById('bookingModal');
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+    }
+
+    function closeBookingModal() {
+      const modal = document.getElementById('bookingModal');
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+    }
+
+    document.getElementById('bookingModal').addEventListener('click', (e) => {
+      if (e.target.id === 'bookingModal') closeBookingModal();
+    });
+
+    document.getElementById('bookingForm').addEventListener('submit', (e) => {
+      e.preventDefault();
+      const name = document.getElementById('custName').value.trim();
+      const date = document.getElementById('pickupDate').value.replace('T', ' ');
+      const loc = document.getElementById('pickupLocation').value.trim();
+      const msg = [
+        'Hello Vexora Travels, I would like to book a cab:',
+        `• Vehicle: ${activeBooking.vehicle}`,
+        `• Package: ${activeBooking.pkg}`,
+        `• Tariff: ${activeBooking.rate}`,
+        `• Name: ${name}`,
+        `• Pickup Date & Time: ${date}`,
+        `• Pickup Location: ${loc}`,
+      ].join('\n');
+      window.open(`https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(msg)}`, '_blank', 'noopener,noreferrer');
+      closeBookingModal();
+    });
+
+    // ---- Mobile Menu ----
+    const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+    const mobileMenu = document.getElementById('mobileMenu');
+    const iconOpen = document.getElementById('iconOpen');
+    const iconClose = document.getElementById('iconClose');
+
+    function closeMobileMenu() {
+      mobileMenu.classList.add('hidden');
+      iconOpen.classList.remove('hidden');
+      iconClose.classList.add('hidden');
+    }
+
+    mobileMenuBtn.addEventListener('click', () => {
+      const hidden = mobileMenu.classList.toggle('hidden');
+      iconOpen.classList.toggle('hidden', !hidden);
+      iconClose.classList.toggle('hidden', hidden);
+    });
+
+    document.querySelectorAll('.mobile-link').forEach((link) => {
+      link.addEventListener('click', closeMobileMenu);
+    });
+
+    // ---- Scroll Reveal ----
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach((entry) => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+          observer.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.1 });
+    document.querySelectorAll('.reveal').forEach((el) => observer.observe(el));
+
+    // ---- Init ----
+    document.getElementById('year').textContent = new Date().getFullYear();
+    document.getElementById('floatingWaBtn').href =
+      `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent('Hi Vexora Travels, I would like to book a cab in Kochi.')}`;
+  </script>
+</body>
+</html>
