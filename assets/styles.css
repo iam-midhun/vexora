@@ -1,0 +1,53 @@
+
+    /* Custom Scrollbar & Smooth Accordion Transitions */
+    html {
+      scroll-padding-top: 84px;
+    }
+    body {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      background-color: #FFFFFF;
+      color: #0B0D10;
+      overflow-x: hidden;
+    }
+    h1, h2, h3, .font-heading {
+      font-family: 'Comfortaa', sans-serif;
+      font-weight: 400;
+    }
+    /* Hero background with dark atmospheric gradient fallback */
+    .hero-bg {
+      background-color: #0B0D10;
+      background-image:
+        linear-gradient(110deg, rgba(11, 13, 16, 0.92) 0%, rgba(11, 13, 16, 0.78) 52%, rgba(20, 23, 29, 0.65) 100%),
+        url('https://images.unsplash.com/photo-1602216056096-3b40cc0c9944?auto=format&fit=crop&w=1920&q=80');
+      background-size: cover;
+      background-position: center;
+    }
+    /* Smooth FAQ accordion animation */
+    .faq-content {
+      display: grid;
+      grid-template-rows: 0fr;
+      transition: grid-template-rows 0.32s cubic-bezier(0.4, 0, 0.2, 1);
+    }
+    .faq-item.active .faq-content {
+      grid-template-rows: 1fr;
+    }
+    .faq-inner {
+      overflow: hidden;
+    }
+    .faq-icon {
+      transition: transform 0.3s ease;
+    }
+    .faq-item.active .faq-icon {
+      transform: rotate(45deg);
+    }
+    /* Subtle reveal animation */
+    .reveal {
+      opacity: 0;
+      transform: translateY(20px);
+      transition: opacity 0.65s ease, transform 0.65s ease;
+    }
+    .reveal.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  
